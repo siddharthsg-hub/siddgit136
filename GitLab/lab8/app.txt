@@ -1,0 +1,7 @@
+base application code
+<<<<<<< HEAD
+=======
+feature A:login module
+feature B:student regestration
+feature C:attendance module
+>>>>>>> 3f8b493 (add attendence module)
